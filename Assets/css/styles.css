@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 40px !important;
+    padding-top: 56px !important;
+}
+
+.fixed-top .collapse {
+    padding-top: 56px !important;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+.stars {
+    display: inline-flex;
+    cursor: pointer;
+}
+
+.star {
+    font-size: 40px;
+    color: lightgray;
+    transition: color 0.2s;
+}
+
+.star.selected,
+.star.hover {
+    color: #83ff4a;
+    /* cor azul como na imagem */
+}
+
+p {
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+.navbar {
+    background-color: #ffffff !important;
+}
+
+
+
+
+
+
+
+
+
+.rating {
+    unicode-bidi: bidi-override;
+    direction: rtl;
+    font-size: 24px;
+    color: #ccc;
+}
+
+.rating input {
+    display: none;
+}
+
+.rating label {
+    cursor: pointer;
+    padding: 0 5px;
+}
+
+.rating label:hover,
+.rating label:hover~label,
+.rating input:checked~label {
+    color: #e17450;
+}
+
+.product-name {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.question {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+
+.bg-swift {
+    background-color: #e17450 !important;
+}
+
+
+.meu-botao {
+    background-color: #e17450;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.meu-botao:hover {
+    background-color: #c95f3f !important;
+    /* tom mais escuro ao passar o mouse */
+}
+
+.btn {
+    border: none !important;
+}
+
+.container {
+    margin-left: 50px;
+}
+
+.navbar-toggler:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.icon-link {
+  text-decoration: none; /* tira sublinhado */
+}
+
+.icon-link:hover {
+  color: #c95f3f !important; /* não muda de cor no hover */
+}
